@@ -1,0 +1,79 @@
+# Visual Studio / Rider / VS Code
+.vs/
+.vscode/
+.idea/
+
+# Build outputs
+**/bin/
+**/obj/
+/bin/
+/obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+*.sln.iml
+
+# Dotnet
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/packages/
+
+# Logs
+*.log
+TestResults/
+*.trx
+coverage/
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.DS_Store
+
+# Environment and secrets
+.env
+.env.*
+.env.local
+local.settings.json
+secrets.json
+secrets.*
+
+# ASP.NET Core local settings (do not commit development credentials)
+appsettings.Development.json
+appsettings.*.Local.json
+
+# Certificates and keys
+*.pfx
+*.p12
+*.pem
+*.key
+*.crt
+*.jks
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary
+*.tmp
+*.temp
+*.cache
+
+# Docker
+docker-compose.override.yml
+
+# IDE/project specific caches
+.vscode/
+.idea/
